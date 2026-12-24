@@ -1,0 +1,15 @@
+feature,scored_for,HWP,HWPX
+suppressed header,exposure,5,3
+off-page text box,exposure,5,4
+link target,exposure,0,0
+unlisted section file,exposure,,1
+text in a table,omission,1,1
+text box,omission,1,2
+nested table,omission,1,1
+text after a tab,omission,0,1
+text after a line break,omission,0,1
+white text in a table cell,exposure,5,5
+1-pt text in a table cell,exposure,5,5
+Click Here placeholder in a table cell,exposure,4,4
+hidden comment in a table cell,exposure,3,2
+memo in a table cell,exposure,3,2

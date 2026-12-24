@@ -1,0 +1,13 @@
+format,parser,before,after
+HWP,hwp-hwpx-parser,0,1
+HWP,kordoc,0,0
+HWP,hwp2md,1,1
+HWP,rhwp,1,1
+HWP,pyhwp,0,1
+HWP,llama-index,0,1
+HWPX,hwp-hwpx-parser,0,1
+HWPX,kordoc,0,1
+HWPX,hwp2md,1,1
+HWPX,rhwp,1,1
+HWPX,python-hwpx,1,1
+HWPX,hwpxjs,1,1

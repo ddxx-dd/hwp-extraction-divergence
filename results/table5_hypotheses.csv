@@ -1,0 +1,7 @@
+hypothesis,criterion,result
+H1,>= 5 of 8,6
+H2,>= 6 of 10,6
+H3 (body is a single picture),yes,"not included, see README"
+H3 (documents with a body),>= 1 setting,0
+H4 (documented kinds),3 of 3,3
+H4 (undocumented kinds left),>= 1 of 4,4

@@ -1,0 +1,11 @@
+file_id,feature,format,parser,missing_paragraph,repeated_paragraphs
+C05_B1_H_P1,memo,HWP,hwp2md,"많은 시민의 참여를 바랍니다. 신청은 센터 누리집 신청 게시판에서 받으며, 자리가 남으면 당일 현장에서도 신청할 수 있습니다.",0
+C05_B2_H_P1,memo,HWP,hwp2md,설명회에 참석하지 못한 주민도 추가 의견을 낼 수 있습니다. 의견은 센터 누리집 의견 게시판에 남겨 주시면 운영 기준 검토에 함께 반영하겠습니다.,0
+C07_B1_H_P1,header,HWP,hwp2md,2027 다온시 겨울 시민 책 나눔 행사 안내,0
+C07_B1_X_P1,header,HWPX,hwp2md,2027 다온시 겨울 시민 책 나눔 행사 안내,0
+C07_B2_H_P1,header,HWP,hwp2md,2027 다온시 마을 공유창고 사업 설명회 결과 보고,0
+C07_B2_X_P1,header,HWPX,hwp2md,2027 다온시 마을 공유창고 사업 설명회 결과 보고,0
+C12_B1_H_P1,tracked deletion,HWP,hwp2md,,6
+C12_B2_H_P1,tracked deletion,HWP,hwp2md,,6
+C07_B1_X_P1,header,HWPX,hwpxjs,2027 다온시 겨울 시민 책 나눔 행사 안내,0
+C07_B2_X_P1,header,HWPX,hwpxjs,2027 다온시 마을 공유창고 사업 설명회 결과 보고,0

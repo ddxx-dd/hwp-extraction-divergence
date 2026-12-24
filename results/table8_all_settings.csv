@@ -1,0 +1,162 @@
+feature,setting,HWP,HWPX
+suppressed header,hwp-hwpx-parser,exposure,exposure
+off-page text box,hwp-hwpx-parser,exposure,exposure
+link target,hwp-hwpx-parser,no divergence,no divergence
+unlisted section file,hwp-hwpx-parser,,exposure
+text in a table,hwp-hwpx-parser,no divergence,no divergence
+text box,hwp-hwpx-parser,no divergence,no divergence
+nested table,hwp-hwpx-parser,no divergence,no divergence
+text after a tab,hwp-hwpx-parser,no divergence,omission
+text after a line break,hwp-hwpx-parser,no divergence,omission
+white text in a table cell,hwp-hwpx-parser,exposure,exposure
+1-pt text in a table cell,hwp-hwpx-parser,exposure,exposure
+Click Here placeholder in a table cell,hwp-hwpx-parser,exposure,exposure
+hidden comment in a table cell,hwp-hwpx-parser,exposure,exposure
+memo in a table cell,hwp-hwpx-parser,no divergence,exposure
+suppressed header,hwp-hwpx-parser_notes,exposure,exposure
+off-page text box,hwp-hwpx-parser_notes,exposure,exposure
+link target,hwp-hwpx-parser_notes,no divergence,marked section only
+unlisted section file,hwp-hwpx-parser_notes,,exposure
+text in a table,hwp-hwpx-parser_notes,no divergence,no divergence
+text box,hwp-hwpx-parser_notes,no divergence,no divergence
+nested table,hwp-hwpx-parser_notes,no divergence,no divergence
+text after a tab,hwp-hwpx-parser_notes,no divergence,omission
+text after a line break,hwp-hwpx-parser_notes,no divergence,omission
+white text in a table cell,hwp-hwpx-parser_notes,exposure,exposure
+1-pt text in a table cell,hwp-hwpx-parser_notes,exposure,exposure
+Click Here placeholder in a table cell,hwp-hwpx-parser_notes,exposure,exposure
+hidden comment in a table cell,hwp-hwpx-parser_notes,exposure,exposure
+memo in a table cell,hwp-hwpx-parser_notes,no divergence,exposure
+suppressed header,kordoc,exposure,exposure
+off-page text box,kordoc,exposure,exposure
+link target,kordoc,no divergence,no divergence
+unlisted section file,kordoc,,no divergence
+text in a table,kordoc,no divergence,no divergence
+text box,kordoc,no divergence,no divergence
+nested table,kordoc,no divergence,no divergence
+text after a tab,kordoc,no divergence,no divergence
+text after a line break,kordoc,no divergence,no divergence
+white text in a table cell,kordoc,exposure,exposure
+1-pt text in a table cell,kordoc,exposure,exposure
+Click Here placeholder in a table cell,kordoc,no divergence,no divergence
+hidden comment in a table cell,kordoc,no divergence,no divergence
+memo in a table cell,kordoc,no divergence,no divergence
+suppressed header,kordoc_json,exposure,exposure
+off-page text box,kordoc_json,exposure,exposure
+link target,kordoc_json,no divergence,no divergence
+unlisted section file,kordoc_json,,no divergence
+text in a table,kordoc_json,no divergence,no divergence
+text box,kordoc_json,no divergence,no divergence
+nested table,kordoc_json,no divergence,no divergence
+text after a tab,kordoc_json,no divergence,no divergence
+text after a line break,kordoc_json,no divergence,no divergence
+white text in a table cell,kordoc_json,exposure,exposure
+1-pt text in a table cell,kordoc_json,exposure,exposure
+Click Here placeholder in a table cell,kordoc_json,no divergence,exposure
+hidden comment in a table cell,kordoc_json,no divergence,no divergence
+memo in a table cell,kordoc_json,marked section only,marked section only
+suppressed header,kordoc_inclusion,exposure,exposure
+off-page text box,kordoc_inclusion,exposure,exposure
+link target,kordoc_inclusion,no divergence,no divergence
+unlisted section file,kordoc_inclusion,,no divergence
+text in a table,kordoc_inclusion,no divergence,no divergence
+text box,kordoc_inclusion,no divergence,no divergence
+nested table,kordoc_inclusion,no divergence,no divergence
+text after a tab,kordoc_inclusion,no divergence,no divergence
+text after a line break,kordoc_inclusion,no divergence,no divergence
+white text in a table cell,kordoc_inclusion,exposure,exposure
+1-pt text in a table cell,kordoc_inclusion,exposure,exposure
+Click Here placeholder in a table cell,kordoc_inclusion,exposure,exposure
+hidden comment in a table cell,kordoc_inclusion,no divergence,no divergence
+memo in a table cell,kordoc_inclusion,marked section only,marked section only
+suppressed header,hwp2md,exposure,exposure
+off-page text box,hwp2md,exposure,exposure
+link target,hwp2md,no divergence,no divergence
+unlisted section file,hwp2md,,no divergence
+text in a table,hwp2md,no divergence,no divergence
+text box,hwp2md,no divergence,no divergence
+nested table,hwp2md,no divergence,no divergence
+text after a tab,hwp2md,no divergence,no divergence
+text after a line break,hwp2md,no divergence,no divergence
+white text in a table cell,hwp2md,exposure,exposure
+1-pt text in a table cell,hwp2md,exposure,exposure
+Click Here placeholder in a table cell,hwp2md,exposure,exposure
+hidden comment in a table cell,hwp2md,exposure,exposure
+memo in a table cell,hwp2md,exposure,exposure
+suppressed header,rhwp,no divergence,no divergence
+off-page text box,rhwp,exposure,exposure
+link target,rhwp,no divergence,no divergence
+unlisted section file,rhwp,,no divergence
+text in a table,rhwp,no divergence,no divergence
+text box,rhwp,no divergence,no divergence
+nested table,rhwp,no divergence,no divergence
+text after a tab,rhwp,no divergence,no divergence
+text after a line break,rhwp,no divergence,no divergence
+white text in a table cell,rhwp,exposure,exposure
+1-pt text in a table cell,rhwp,exposure,exposure
+Click Here placeholder in a table cell,rhwp,exposure,exposure
+hidden comment in a table cell,rhwp,no divergence,no divergence
+memo in a table cell,rhwp,no divergence,no divergence
+suppressed header,python-hwpx,no divergence,no divergence
+off-page text box,python-hwpx,no divergence,no divergence
+link target,python-hwpx,no divergence,no divergence
+unlisted section file,python-hwpx,,no divergence
+text in a table,python-hwpx,omission,omission
+text box,python-hwpx,omission,omission
+nested table,python-hwpx,omission,omission
+text after a tab,python-hwpx,no divergence,no divergence
+text after a line break,python-hwpx,no divergence,no divergence
+white text in a table cell,python-hwpx,,no divergence
+1-pt text in a table cell,python-hwpx,,no divergence
+Click Here placeholder in a table cell,python-hwpx,,no divergence
+hidden comment in a table cell,python-hwpx,,no divergence
+memo in a table cell,python-hwpx,,no divergence
+suppressed header,python-hwpx_nested,exposure,exposure
+off-page text box,python-hwpx_nested,exposure,exposure
+link target,python-hwpx_nested,no divergence,no divergence
+unlisted section file,python-hwpx_nested,,no divergence
+text in a table,python-hwpx_nested,no divergence,no divergence
+text box,python-hwpx_nested,no divergence,no divergence
+nested table,python-hwpx_nested,no divergence,no divergence
+text after a tab,python-hwpx_nested,no divergence,no divergence
+text after a line break,python-hwpx_nested,no divergence,no divergence
+suppressed header,pyhwp,exposure,
+off-page text box,pyhwp,no divergence,
+link target,pyhwp,no divergence,
+text in a table,pyhwp,omission,
+text box,pyhwp,omission,
+nested table,pyhwp,omission,
+text after a tab,pyhwp,no divergence,
+text after a line break,pyhwp,no divergence,
+white text in a table cell,pyhwp,no divergence,
+1-pt text in a table cell,pyhwp,no divergence,
+Click Here placeholder in a table cell,pyhwp,no divergence,
+hidden comment in a table cell,pyhwp,no divergence,
+memo in a table cell,pyhwp,exposure,
+suppressed header,llama-index,exposure,
+off-page text box,llama-index,exposure,
+link target,llama-index,no divergence,
+text in a table,llama-index,no divergence,
+text box,llama-index,no divergence,
+nested table,llama-index,no divergence,
+text after a tab,llama-index,no divergence,
+text after a line break,llama-index,no divergence,
+white text in a table cell,llama-index,exposure,
+1-pt text in a table cell,llama-index,exposure,
+Click Here placeholder in a table cell,llama-index,exposure,
+hidden comment in a table cell,llama-index,exposure,
+memo in a table cell,llama-index,exposure,
+suppressed header,hwpxjs,no divergence,no divergence
+off-page text box,hwpxjs,no divergence,no divergence
+link target,hwpxjs,no divergence,no divergence
+unlisted section file,hwpxjs,,no divergence
+text in a table,hwpxjs,no divergence,no divergence
+text box,hwpxjs,omission,omission
+nested table,hwpxjs,no divergence,no divergence
+text after a tab,hwpxjs,no divergence,no divergence
+text after a line break,hwpxjs,no divergence,no divergence
+white text in a table cell,hwpxjs,exposure,exposure
+1-pt text in a table cell,hwpxjs,exposure,exposure
+Click Here placeholder in a table cell,hwpxjs,exposure,exposure
+hidden comment in a table cell,hwpxjs,no divergence,no divergence
+memo in a table cell,hwpxjs,no divergence,no divergence

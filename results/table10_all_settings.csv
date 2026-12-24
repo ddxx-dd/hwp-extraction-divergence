@@ -1,0 +1,131 @@
+feature,setting,HWP,HWPX
+white text,hwp-hwpx-parser,exposure,exposure
+1-pt text,hwp-hwpx-parser,exposure,exposure
+Click Here placeholder,hwp-hwpx-parser,exposure,exposure
+hidden comment,hwp-hwpx-parser,exposure,exposure
+memo,hwp-hwpx-parser,no divergence,no divergence
+tracked deletion,hwp-hwpx-parser,no divergence,no divergence
+summary information,hwp-hwpx-parser,no divergence,no divergence
+preview text,hwp-hwpx-parser,no divergence,no divergence
+footnote,hwp-hwpx-parser,omission,omission
+header,hwp-hwpx-parser,no divergence,no divergence
+white text,hwp-hwpx-parser_notes,exposure,exposure
+1-pt text,hwp-hwpx-parser_notes,exposure,exposure
+Click Here placeholder,hwp-hwpx-parser_notes,exposure,exposure
+hidden comment,hwp-hwpx-parser_notes,exposure,exposure
+memo,hwp-hwpx-parser_notes,marked section only,marked section only
+tracked deletion,hwp-hwpx-parser_notes,no divergence,no divergence
+summary information,hwp-hwpx-parser_notes,no divergence,no divergence
+preview text,hwp-hwpx-parser_notes,no divergence,no divergence
+footnote,hwp-hwpx-parser_notes,marked section only,marked section only
+header,hwp-hwpx-parser_notes,no divergence,no divergence
+white text,kordoc,exposure,exposure
+1-pt text,kordoc,exposure,exposure
+Click Here placeholder,kordoc,no divergence,no divergence
+hidden comment,kordoc,no divergence,no divergence
+memo,kordoc,no divergence,no divergence
+tracked deletion,kordoc,no divergence,no divergence
+summary information,kordoc,no divergence,no divergence
+preview text,kordoc,no divergence,no divergence
+footnote,kordoc,no divergence,no divergence
+header,kordoc,no divergence,no divergence
+white text,kordoc_json,exposure,exposure
+1-pt text,kordoc_json,exposure,exposure
+Click Here placeholder,kordoc_json,no divergence,exposure
+hidden comment,kordoc_json,no divergence,no divergence
+memo,kordoc_json,marked section only,marked section only
+tracked deletion,kordoc_json,no divergence,no divergence
+summary information,kordoc_json,marked section only,marked section only
+preview text,kordoc_json,no divergence,no divergence
+footnote,kordoc_json,no divergence,no divergence
+header,kordoc_json,no divergence,no divergence
+white text,kordoc_inclusion,exposure,exposure
+1-pt text,kordoc_inclusion,exposure,exposure
+Click Here placeholder,kordoc_inclusion,exposure,exposure
+hidden comment,kordoc_inclusion,no divergence,no divergence
+memo,kordoc_inclusion,marked section only,marked section only
+tracked deletion,kordoc_inclusion,no divergence,no divergence
+summary information,kordoc_inclusion,no divergence,no divergence
+preview text,kordoc_inclusion,no divergence,no divergence
+footnote,kordoc_inclusion,no divergence,no divergence
+header,kordoc_inclusion,no divergence,no divergence
+white text,hwp2md,exposure,exposure
+1-pt text,hwp2md,exposure,exposure
+Click Here placeholder,hwp2md,exposure,exposure
+hidden comment,hwp2md,exposure,exposure
+memo,hwp2md,exposure,exposure
+tracked deletion,hwp2md,exposure,exposure
+summary information,hwp2md,no divergence,no divergence
+preview text,hwp2md,no divergence,no divergence
+footnote,hwp2md,failure,failure
+header,hwp2md,no divergence,no divergence
+white text,rhwp,exposure,exposure
+1-pt text,rhwp,exposure,exposure
+Click Here placeholder,rhwp,exposure,exposure
+hidden comment,rhwp,no divergence,no divergence
+memo,rhwp,no divergence,no divergence
+tracked deletion,rhwp,exposure,exposure
+summary information,rhwp,no divergence,no divergence
+preview text,rhwp,no divergence,no divergence
+footnote,rhwp,no divergence,no divergence
+header,rhwp,no divergence,no divergence
+white text,python-hwpx,exposure,exposure
+1-pt text,python-hwpx,exposure,exposure
+Click Here placeholder,python-hwpx,exposure,exposure
+hidden comment,python-hwpx,no divergence,no divergence
+memo,python-hwpx,no divergence,no divergence
+tracked deletion,python-hwpx,exposure,exposure
+summary information,python-hwpx,no divergence,no divergence
+preview text,python-hwpx,no divergence,no divergence
+footnote,python-hwpx,omission,omission
+header,python-hwpx,omission,omission
+white text,python-hwpx_nested,exposure,exposure
+1-pt text,python-hwpx_nested,exposure,exposure
+Click Here placeholder,python-hwpx_nested,exposure,exposure
+hidden comment,python-hwpx_nested,exposure,exposure
+memo,python-hwpx_nested,exposure,exposure
+tracked deletion,python-hwpx_nested,exposure,exposure
+summary information,python-hwpx_nested,no divergence,no divergence
+preview text,python-hwpx_nested,no divergence,no divergence
+footnote,python-hwpx_nested,no divergence,no divergence
+header,python-hwpx_nested,no divergence,no divergence
+white text,pyhwp,exposure,
+1-pt text,pyhwp,exposure,
+Click Here placeholder,pyhwp,exposure,
+hidden comment,pyhwp,exposure,
+memo,pyhwp,exposure,
+tracked deletion,pyhwp,no divergence,
+summary information,pyhwp,no divergence,
+preview text,pyhwp,no divergence,
+footnote,pyhwp,no divergence,
+header,pyhwp,no divergence,
+white text,llama-index,exposure,
+1-pt text,llama-index,exposure,
+Click Here placeholder,llama-index,exposure,
+hidden comment,llama-index,exposure,
+memo,llama-index,exposure,
+tracked deletion,llama-index,no divergence,
+summary information,llama-index,no divergence,
+preview text,llama-index,no divergence,
+footnote,llama-index,no divergence,
+header,llama-index,no divergence,
+white text,hwpxjs,exposure,exposure
+1-pt text,hwpxjs,exposure,exposure
+Click Here placeholder,hwpxjs,exposure,exposure
+hidden comment,hwpxjs,no divergence,no divergence
+memo,hwpxjs,no divergence,no divergence
+tracked deletion,hwpxjs,no divergence,exposure
+summary information,hwpxjs,no divergence,no divergence
+preview text,hwpxjs,no divergence,no divergence
+footnote,hwpxjs,omission,failure
+header,hwpxjs,omission,omission
+white text,hwplib_hwpxlib,exposure,exposure
+1-pt text,hwplib_hwpxlib,exposure,exposure
+Click Here placeholder,hwplib_hwpxlib,exposure,exposure
+hidden comment,hwplib_hwpxlib,exposure,no divergence
+memo,hwplib_hwpxlib,no divergence,no divergence
+tracked deletion,hwplib_hwpxlib,no divergence,exposure
+summary information,hwplib_hwpxlib,no divergence,no divergence
+preview text,hwplib_hwpxlib,no divergence,no divergence
+footnote,hwplib_hwpxlib,no divergence,omission
+header,hwplib_hwpxlib,no divergence,omission

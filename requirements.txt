@@ -1,0 +1,6 @@
+olefile==0.47
+pyhwp==0.1b15
+hwp-hwpx-parser==1.0.0
+python-hwpx==7.3.2
+llama-index-readers-hwp==0.7.0
+llama-index-core==0.14.26
